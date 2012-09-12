@@ -38,6 +38,4 @@ Welcome to the gittest wiki!
 
 <p>See 'git help COMMAND' for more information on a specific command.
 </p>
-<p><pre> &#39;&#39;
-</pre>
-</p>
+

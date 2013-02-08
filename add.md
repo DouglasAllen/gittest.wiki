@@ -329,14 +329,20 @@ The git add command can be used to add ignored files with the &#45;f (force) opt
 </p>
 
 
-<p><pre>       patch
-           This lets you choose one path out of a status like selection. After choosing the path, it presents the diff between the index
-           and the working tree file and asks you if you want to stage the change of each hunk. You can say&#58;
+<p>
+<pre>
+       patch
+This lets you choose one path out of a status like selection. 
+After choosing the path, it presents the diff between the index
+and the working tree file and asks you if you want to stage the change of each hunk.
+ You can say&#58;
 </pre>
 </p>
 
 
-<p><pre>               y &#45; stage this hunk
+<p>
+<pre>
+               y &#45; stage this hunk
                n &#45; do not stage this hunk
                q &#45; quit&#59; do not stage this hunk nor any of the remaining ones
                a &#45; stage this hunk and all later hunks in the file
@@ -354,7 +360,10 @@ The git add command can be used to add ignored files with the &#45;f (force) opt
 </p>
 
 
-<p><pre>           After deciding the fate for all hunks, if there is any hunk that was chosen, the index is updated with the selected hunks.
+<p>
+<pre>
+After deciding the fate for all hunks, if there is any hunk that was chosen, 
+the index is updated with the selected hunks.
 </pre>
 </p>
 
@@ -366,7 +375,9 @@ The git add command can be used to add ignored files with the &#45;f (force) opt
 
 <p>SEE ALSO
 </p>
-<p><pre>       git&#45;status(1) git&#45;rm(1) git&#45;reset(1) git&#45;mv(1) git&#45;commit(1) git&#45;update&#45;index(1)
+<p>
+<pre>
+       git&#45;status(1) git&#45;rm(1) git&#45;reset(1) git&#45;mv(1) git&#45;commit(1) git&#45;update&#45;index(1)
 </pre>
 </p>
 
@@ -378,7 +389,9 @@ The git add command can be used to add ignored files with the &#45;f (force) opt
 
 <p>DOCUMENTATION
 </p>
-<p><pre>       Documentation by Junio C Hamano and the git&#45;list &lt;git@vger.kernel.org&#91;2&#93;&gt;.
+<p>
+<pre>
+       Documentation by Junio C Hamano and the git&#45;list &lt;git@vger.kernel.org&#91;2&#93;&gt;.
 </pre>
 </p>
 

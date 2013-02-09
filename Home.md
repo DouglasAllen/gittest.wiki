@@ -1,5 +1,6 @@
 Welcome to the gittest wiki!
 
+first see: http://www.kernel.org/pub/software/scm/git/docs/
 
 <p><i>usage: git [--version] [--exec-path[=GIT_EXEC_PATH]] [--html-path]</i>
 </p>
@@ -38,4 +39,3 @@ Welcome to the gittest wiki!
 
 <p>See 'git help COMMAND' for more information on a specific command.
 </p>
-

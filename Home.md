@@ -2,18 +2,24 @@ Welcome to the gittest wiki!
 
 first see: http://www.kernel.org/pub/software/scm/git/docs/
 
-<p><i>usage: git [--version] [--exec-path[=GIT_EXEC_PATH]] [--html-path]</i>
+<p>
+<i>
+usage: git [--version] [--exec-path[=GIT_EXEC_PATH]] [--html-path]</i>
 </p>
-<p><pre>           &#91;&#45;p&#124;&#45;&#45;paginate&#124;&#45;&#45;no&#45;pager&#93; &#91;&#45;&#45;no&#45;replace&#45;objects&#93;
-           &#91;&#45;&#45;bare&#93; &#91;&#45;&#45;git&#45;dir&#61;GIT_DIR&#93; &#91;&#45;&#45;work&#45;tree&#61;GIT_WORK_TREE&#93;
-           &#91;&#45;c name&#61;value&#93; &#91;&#45;&#45;help&#93;
-           COMMAND &#91;ARGS&#93;
+<p>
+<pre>           
+&#91;&#45;p&#124;&#45;&#45;paginate&#124;&#45;&#45;no&#45;pager&#93; &#91;&#45;&#45;no&#45;replace&#45;objects&#93;
+&#91;&#45;&#45;bare&#93; &#91;&#45;&#45;git&#45;dir&#61;GIT_DIR&#93; &#91;&#45;&#45;work&#45;tree&#61;GIT_WORK_TREE&#93;
+&#91;&#45;c name&#61;value&#93; &#91;&#45;&#45;help&#93;
+COMMAND &#91;ARGS&#93;
 </pre>
 </p>
 
 <p>The most commonly used git commands are:
 </p>
-<p><pre>   add        Add file contents to the index
+<p>
+<pre>
+   add        Add file contents to the index
    bisect     Find by binary search the change that introduced a bug
    branch     List, create, or delete branches
    checkout   Checkout a branch or paths to the working tree
@@ -37,5 +43,6 @@ first see: http://www.kernel.org/pub/software/scm/git/docs/
 </pre>
 </p>
 
-<p>See 'git help COMMAND' for more information on a specific command.
+<p>
+See 'git help COMMAND' for more information on a specific command.
 </p>

@@ -1,2 +1,2 @@
-# http://git-scm.com/docs/git-checkout
+# [Git](http://git-scm.com/docs/)
 

@@ -6,11 +6,7 @@ first see: http://www.kernel.org/pub/software/scm/git/docs/
 <i>
 usage: git [--version] [--exec-path[=GIT_EXEC_PATH]] [--html-path]</i>
 </p>
-<p>
-<pre>           
-&#91;&#45;p&#124;&#45;&#45;paginate&#124;&#45;&#45;no&#45;pager&#93; &#91;&#45;&#45;no&#45;replace&#45;objects&#93;
-&#91;&#45;&#45;bare&#93; &#91;&#45;&#45;git&#45;dir&#61;GIT_DIR&#93; &#91;&#45;&#45;work&#45;tree&#61;GIT_WORK_TREE&#93;
-&#91;&#45;c name&#61;value&#93; &#91;&#45;&#45;help&#93;
+<p>&#45;&#45;help&#93;
 COMMAND &#91;ARGS&#93;
 </pre>
 </p>
